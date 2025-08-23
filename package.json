@@ -1,0 +1,57 @@
+{
+  "name": "@tigthor/encyption-utils",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Simple and secure encryption/decryption utility for TypeScript applications",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "module": "dist/index.esm.js",
+  "scripts": {
+    "build": "rollup -c",
+    "build:types": "tsc --declaration --emitDeclarationOnly --outDir dist",
+    "dev": "rollup -c -w",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts",
+    "lint:fix": "eslint src/**/*.ts --fix",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "encryption",
+    "decryption",
+    "crypto",
+    "typescript",
+    "security",
+    "aes",
+    "utilities"
+  ],
+  "author": "tigthor",
+  "license": "MIT",
+  "files": [
+    "dist"
+  ],
+  "devDependencies": {
+    "@rollup/plugin-typescript": "^11.1.6",
+    "@types/crypto-js": "^4.2.2",
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.11.30",
+    "@typescript-eslint/eslint-plugin": "^7.3.1",
+    "@typescript-eslint/parser": "^7.3.1",
+    "eslint": "^8.57.0",
+    "jest": "^29.7.0",
+    "rollup": "^4.13.0",
+    "ts-jest": "^29.1.2",
+    "tslib": "^2.6.2",
+    "typescript": "^5.4.3"
+  },
+  "dependencies": {
+    "crypto-js": "^4.2.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tigthor/encyption.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tigthor/encyption/issues"
+  },
+  "homepage": "https://github.com/tigthor/encyption#readme"
+}
