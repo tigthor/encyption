@@ -1,6 +1,25 @@
 # @tigthor/encyption-utils
 
+[![npm version](https://badge.fury.io/js/@tigthor%2Fencyption-utils.svg)](https://badge.fury.io/js/@tigthor%2Fencyption-utils)
+[![GitHub](https://img.shields.io/github/license/tigthor/encyption)](https://github.com/tigthor/encyption/blob/main/LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/tigthor/encyption)](https://github.com/tigthor/encyption/stargazers)
+[![GitHub issues](https://img.shields.io/github/issues/tigthor/encyption)](https://github.com/tigthor/encyption/issues)
+
 A simple, secure, and easy-to-use encryption/decryption utility for TypeScript applications. Works seamlessly with both backend APIs and frontend Next.js applications.
+
+## 📦 Installation
+
+```bash
+npm install @tigthor/encyption-utils
+```
+
+```bash
+pnpm add @tigthor/encyption-utils
+```
+
+```bash
+yarn add @tigthor/encyption-utils
+```
 
 ## Features
 
